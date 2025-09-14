@@ -1,0 +1,23 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34622.214
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{888888A0-9F3D-457C-B088-3A5042F75D52}") = "Ticket #705", "Ticket #705\Ticket #705.pyproj", "{9B0CDEA7-B043-4649-A6B1-DB45AF303E16}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9B0CDEA7-B043-4649-A6B1-DB45AF303E16}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9B0CDEA7-B043-4649-A6B1-DB45AF303E16}.Release|Any CPU.ActiveCfg = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EA75DD87-88AD-40F7-A1BD-CB802A8CB44A}
+	EndGlobalSection
+EndGlobal
